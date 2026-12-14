@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora&display=swap');
 /*LISTAS */
 
 ul {
@@ -422,4 +423,82 @@ header {
 .btn:hover,
 .link-seta:hover {
 	opacity: 0.8;
+}
+
+/* TIPOGRAFIAS */
+
+body { font-family: Inter, Arial, sans-serif; color: #5B6B82; line-height: 1.6; }
+h1, h2, h3 { font-family: Lora, Georgia, serif; font-weight: 400; color: #073B70; line-height: 1.25; margin: 0 0 0.75rem; }
+h1 { font-size: 3.2rem; }
+h2 { font-size: 2rem; }
+h2 + h2 { margin-top: -0.75rem; }
+h3 { font-size: 1.3rem; }
+h4 { font-size: 0.75rem; font-weight: 400; margin: 0 0 0.5rem; }
+h5 { font-size: 0.75rem; font-weight: 400; margin: 0 0 0.25rem; }
+
+#logo-header { height: 48px; }
+#logo-footer { max-width: 180px; height: auto; }
+header nav a { font-size: 0.85rem; }
+header .conteudo { display: flow-root; }
+
+.lema { font-family: Lora, Georgia, serif; color: #073B70; font-size: 1.15rem; }
+.cards { margin-top: 1.5rem; }
+
+.horarios li { display: flex; gap: 1.5rem; }
+.quando { flex: 0 0 110px; color: #073B70; }
+.quando h4 { font-size: 0.85rem; margin: 0; }
+.oque h3, .oque p { margin: 0; }
+
+.card-topo h3, .card-topo h4 { color: #FFFFFF; margin: 0.25rem 0; }
+.programacao { margin-top: 1rem; }
+.programacao li ul li { display: flex; gap: 1rem; font-size: 0.82rem; }
+.hora { flex: 0 0 100px; color: #073B70; }
+
+.contatos li { margin-bottom: 1.25rem; }
+.contatos h3, .contatos p { margin: 0; }
+
+footer h4, footer p { margin: 0 0 0.25rem; }
+
+
+/* ADAPTAÇÃO PARA TELA DE TELEFONE */
+
+@media (max-width: 700px) {
+
+	.conteudo { width: 90%; }
+	.secao { padding: 2.5rem 0; }
+	.hero, .hero-centro { padding: 2rem 0; }
+	h1 { font-size: 2.2rem; }
+	h2 { font-size: 1.6rem; }
+
+	.metade, .col-menor, .col-maior, .coluna-3 { display: block; width: 100%; }
+	.direita { text-align: left; }
+
+	
+	header .conteudo { text-align: center; }
+	#logo-header { float: none; display: block; margin: 0 auto 0.75rem; }
+	header nav { display: block; margin: 0 0 0.75rem; }
+	header nav li + li { margin-left: 0.75rem; }
+	header nav a { font-size: 0.8rem; }
+
+	
+	.hero .btn, .formulario .btn { display: block; width: 100%; margin: 0 0 0.75rem; }
+
+	.caixa-logo { margin: 1.5rem 0 0; max-width: none; }
+	.quem-somos .metade + .metade { padding: 1.5rem 0 0; }
+
+	.cards li, .programacao > li, .lista-valores li {
+		display: block;
+		width: 100%;
+		margin: 0 0 1rem;
+		min-height: 0;
+	}
+
+	.horarios li { gap: 1rem; }
+	.quando { flex-basis: 90px; }
+	.programacao li ul li { gap: 0.75rem; }
+	.hora { flex-basis: 85px; }
+
+	.borda-esquerda { padding: 1.5rem 0 0; border-left: 0; border-top: 1px solid #CFE3F2; }
+	.mapa { height: 260px; }
+	footer .coluna-3, footer .metade { margin-bottom: 1rem; }
 }
